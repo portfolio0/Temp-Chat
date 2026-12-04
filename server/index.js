@@ -230,7 +230,9 @@ io.on("connection", (socket) => {
 
     socket.emit(
       "message",
-      createSystemMessage(`Welcome to #${room}, ${name}!`)
+      createSystemMessage(
+        `Welcome to #${room}, ${name}! Messages are temporary and clear if you reload.`
+      )
     );
     socket
       .to(room)

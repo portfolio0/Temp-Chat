@@ -213,6 +213,20 @@ const Chat = () => {
   }, [messages]);
 
   useEffect(() => {
+    if (status !== "connected") return;
+
+    const handleBeforeUnload = (e) => {
+      e.preventDefault();
+      e.returnValue = "";
+    };
+
+    window.addEventListener("beforeunload", handleBeforeUnload);
+    return () => {
+      window.removeEventListener("beforeunload", handleBeforeUnload);
+    };
+  }, [status]);
+
+  useEffect(() => {
     if (!previewAttachment?.data) {
       setPreviewUrl("");
       return;
