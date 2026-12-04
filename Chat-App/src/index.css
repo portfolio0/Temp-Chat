@@ -1,0 +1,55 @@
+:root {
+  color-scheme: light;
+  --bg-canvas: #ffffff;
+  --bg-sidebar: #f8f9fb;
+  --bg-subtle: #f3f4f6;
+  --bg-hover: #eaecef;
+  --bg-input: #ffffff;
+  --border-subtle: #e5e7eb;
+  --border-strong: #d1d5db;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #9ca3af;
+  --brand-accent: #e11d48;
+  --brand-accent-soft: #fff1f2;
+  --primary-btn: #111827;
+  --primary-btn-hover: #1f2937;
+  --bubble-own-bg: #111827;
+  --bubble-own-text: #ffffff;
+  --bubble-other-bg: #f3f4f6;
+  --bubble-other-text: #111827;
+  --online: #16a34a;
+  --shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.05);
+  --shadow-md: 0 8px 24px rgba(17, 24, 39, 0.08);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}

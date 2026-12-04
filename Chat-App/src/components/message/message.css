@@ -1,0 +1,274 @@
+.message-system {
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.32rem 0.85rem;
+  border-radius: 999px;
+  background-color: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  max-width: 90%;
+  text-align: center;
+}
+
+.message-system time {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+}
+
+.message-row {
+  display: flex;
+  width: 100%;
+}
+
+.message-row.own {
+  justify-content: flex-end;
+}
+
+.message-row.other {
+  justify-content: flex-start;
+}
+
+.message-bubble {
+  max-width: min(72%, 540px);
+  padding: 0.75rem 1rem;
+  border-radius: 14px;
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.message-row.own .message-bubble {
+  background-color: var(--bubble-own-bg);
+  color: var(--bubble-own-text);
+  border-bottom-right-radius: 4px;
+  box-shadow: var(--shadow-sm);
+}
+
+.message-row.other .message-bubble {
+  background-color: var(--bubble-other-bg);
+  border: 1px solid var(--border-subtle);
+  color: var(--bubble-other-text);
+  border-bottom-left-radius: 4px;
+}
+
+.message-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.85rem;
+  margin-bottom: 0.28rem;
+  font-size: 0.75rem;
+}
+
+.message-author {
+  font-weight: 600;
+}
+
+.message-row.other .message-author {
+  color: var(--text-primary);
+}
+
+.message-time {
+  font-size: 0.7rem;
+  opacity: 0.65;
+}
+
+.message-text {
+  font-size: 0.94rem;
+  line-height: 1.48;
+}
+
+/* Borderless standalone image messages */
+.message-image-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  max-width: min(72%, 380px);
+}
+
+.message-row.own .message-image-group {
+  align-items: flex-end;
+}
+
+.message-row.other .message-image-group {
+  align-items: flex-start;
+}
+
+.message-image-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  padding: 0 0.15rem;
+}
+
+.attachment-image-btn {
+  display: block;
+  padding: 0;
+  border: none;
+  background: transparent;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: zoom-in;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.attachment-image-btn:hover {
+  opacity: 0.95;
+}
+
+.attachment-image-btn:focus-visible {
+  outline: 2px solid var(--primary-btn);
+  outline-offset: 2px;
+}
+
+.attachment-image {
+  display: block;
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: none;
+}
+
+.message-image-caption-bubble {
+  max-width: 100%;
+}
+
+.message-attachment {
+  margin: 0.35rem 0 0.25rem;
+}
+
+.attachment-audio-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 220px;
+}
+
+.attachment-audio {
+  width: 100%;
+  max-width: 300px;
+  height: 36px;
+}
+
+.attachment-audio-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.74rem;
+  opacity: 0.8;
+}
+
+.attachment-audio-meta a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.attachment-file-card {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.message-row.other .attachment-file-card {
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+}
+
+.message-row.other .attachment-file-card:hover {
+  background-color: var(--bg-sidebar);
+}
+
+.message-row.own .attachment-file-card {
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.message-row.own .attachment-file-card:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+.file-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.message-row.other .file-icon {
+  background-color: var(--bg-subtle);
+  color: var(--text-secondary);
+}
+
+.message-row.own .file-icon {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.file-details {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+.file-name {
+  font-size: 0.86rem;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.file-size {
+  font-size: 0.74rem;
+  opacity: 0.72;
+}
+
+.file-download-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.55rem;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.message-row.other .file-download-label {
+  background-color: var(--bg-subtle);
+  color: var(--text-primary);
+}
+
+.message-row.own .file-download-label {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+@media (max-width: 640px) {
+  .message-bubble,
+  .message-image-group {
+    max-width: 85%;
+  }
+
+  .attachment-image {
+    max-height: 240px;
+  }
+
+  .attachment-audio-wrap {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .attachment-audio {
+    max-width: 240px;
+  }
+}
